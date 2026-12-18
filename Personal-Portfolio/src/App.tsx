@@ -21,13 +21,14 @@ export default function App() {
           />
 
           <div className="about-content">
-            <p className="intro-label">ASPIRING SOFTWARE ENGINEER</p>
+            <p className="intro-label">AI & Machine Learning Enthusiast | Computer Science Graduate</p>
 
             <h1>Nischal Shrestha</h1>
 
             <p className="intro-description">
-              I am a Computer Science student at Weber State University building
-              software and exploring data science through practical projects.
+              I’m Nischal Shrestha, a Computer Science graduate from Weber State University and an incoming master’s student in Data Science. I’m passionate about artificial intelligence, machine learning, and software development, with a growing interest in research and solving real-world problems through data.
+
+I enjoy learning by building, exploring new technologies, and collaborating with others to turn ideas into meaningful solutions.
             </p>
 
             <p className="intro-description">
@@ -50,9 +51,7 @@ export default function App() {
                 LinkedIn ↗
               </a>
 
-              <a className="hero-button" href="/Nischal_Shrestha_Resume.pdf" download="Nischal_Shrestha_Resume.pdf">
-                Download resume ↓
-              </a>
+             
 
               <a className="hero-button primary-button" href="#contact">
                 Get in touch
